@@ -10,7 +10,7 @@
     'use strict';
 
     const CORE_SIGNATURE = "SURAKSHA-KUMBH-SECURE-NODE-2026-AUTH-OJSHWIRAJ";
-    const AUTHOR_CREDIT = "OjshwiRaj (Team Saral)";
+    const AUTHOR_CREDIT = "Abujunayedtanmoy(team Elite nova)";
     const RELEASE_BUILD = "v2.6.4-TACTICAL-SECURE";
 
     // Freeze runtime integrity tokens
@@ -48,7 +48,7 @@
                 <span style="display:inline-block; width:6px; height:6px; border-radius:9999px; background:#22c55e; box-shadow: 0 0 6px #22c55e;"></span>
                 <span style="font-weight:700; color:#f97316;">SURAKSHA NODE</span>
                 <span style="color:#64748b;">•</span>
-                <span style="font-weight:600; color:#e2e8f0;">OjshwiRaj</span>
+                <span style="font-weight:600; color:#e2e8f0;">ArojaMaibam</span>
             </div>
         `;
         document.body.appendChild(badge);
